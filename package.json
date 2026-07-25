@@ -1,0 +1,16 @@
+{
+    "name": "price-tracker-microservice",
+    "version": "1.0.0",
+    "description": "Standalone Solana token price tracker running every second.",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "@solana/web3.js": "^1.91.1",
+        "axios": "^1.6.8",
+        "better-sqlite3": "^12.11.1",
+        "decimal.js": "^10.4.3",
+        "dotenv": "^16.4.5"
+    }
+}
